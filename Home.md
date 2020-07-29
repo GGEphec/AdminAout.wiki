@@ -19,8 +19,9 @@ pq nginx et pas Apache	: 	* Répartition de la charge en cas d'afflux massif
 				* Pas de site dynamique
 					
 ### GlueRecord
-    gortz    IN		NS	ns.gortz.ephec-ti.be
-    ns.gortz.ephec-ti.be	    IN		A	51.178.41.130
+gortz  IN  NS  ns.gortz.ephec-ti.be
+
+ns.gortz.ephec-ti.be  IN  A  51.178.41.130
 
 ### Fail2ban
 Pour empécher le brute force en ssh
