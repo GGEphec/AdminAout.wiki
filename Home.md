@@ -47,8 +47,6 @@ Pour empécher le DoS sur apache
 
 ## TODO
 * Changer mdp ubuntu
-* Faire fail2ban pour éviter les intrusions
-* Faire les schémas
 * Linker le git et Dossier
 * FileZilla faire une copie du dossier
 
