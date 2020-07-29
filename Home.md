@@ -28,27 +28,21 @@ Pour empécher le DoS sur apache
 
 
 
-			[DEFAULT]
-			ignoreip = 192.168.1.21
-			findtime = 1800
-			maxretry = 5
-			bantime = 3600
+	[DEFAULT]
+	ignoreip = 192.168.1.21
+	findtime = 1800
+	maxretry = 5
+	bantime = 3600
 
-			[sshd]
-			enabled = true
+	[sshd]
+	enabled = true
 
-			[sshd-ddos]  
-			enable = true
+	[sshd-ddos]  
+	enable = true
 
-			[recidive]
-			enabled = true
+	[recidive]
+	enabled = true
 
-
-
-
-
-
-	
 
 
 ## TODO
