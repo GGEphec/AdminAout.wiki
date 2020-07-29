@@ -3,11 +3,15 @@ Bienvenue sur le wiki du projet d'Administration Réseaux 2.
 
 # Avancements
 ## DONE
-* ajout utilisateur ubuntu mdp devAdminGr4
-* ajout utilisateur vvandens mdp adminEphec2019
-* ajout de vvandes au sudoers
+* ajout utilisateur ubuntu mdp 
+* ajout utilisateur vvandens mdp 
+* ajout de vvandens au sudoers
 * ajout clé publique vvandens
 * installation docker
+* schémas
+* gluerecord
+* fail2ban
+* site web statique (vitrine) NGINX
 
 
 
