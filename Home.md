@@ -25,19 +25,20 @@ gortz.ephec-ti.be	IN		A	51.178.41.130
 ### Fail2ban
 Pour empécher le brute force en ssh
 Pour empécher le DoS sur apache
+
+
+
 			[DEFAULT]
 			ignoreip = 192.168.1.21
 			findtime = 1800
 			maxretry = 5
 			bantime = 3600
 
-
 			[sshd]
 			enabled = true
 
 			[sshd-ddos]  
 			enable = true
-
 
 			[recidive]
 			enabled = true
